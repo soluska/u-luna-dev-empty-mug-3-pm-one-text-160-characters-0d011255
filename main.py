@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Write one short text from an empty coffee mug at 3 PM.
 
-The program stores a single message and writes it, exactly as-is, to
+The program stores a single message -- the text an empty mug on a desk
+would send its owner at 3 PM -- and writes it, exactly as-is, to
 ``/output/entry.txt`` (or to ``$MAKEFUN_OUTPUT_DIR/entry.txt`` when that
 environment variable is set, which is handy for local testing).
 
@@ -13,8 +14,8 @@ import sys
 from pathlib import Path
 
 TEXT = (
-    "3 PM. Empty since lunch. The plant got watered, your phone got "
-    "charged, and I'm one meeting away from auditioning as a pen holder."
+    "3 PM. Empty and cold, spoon in me since 9, ring stain dry — and "
+    "you're sipping from a bottle like I never held your mornings."
 )
 
 MAX_CHARS = 160

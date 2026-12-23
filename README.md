@@ -4,18 +4,20 @@
 [![make.fun rank](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/soluska/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/rank.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
 [![make.fun reward](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/soluska/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/reward.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
 
+**Entry: "Like I Never Held Your Mornings"**
+
 A tiny program that writes one text message — the text an empty coffee
-mug on a desk would send its owner at 3 PM, begging for an afternoon
-refill:
+mug on a desk would send its owner at 3 PM:
 
-> 3 PM. Empty since lunch. The plant got watered, your phone got charged, and I'm one meeting away from auditioning as a pen holder.
+> 3 PM. Empty and cold, spoon in me since 9, ring stain dry — and you're sipping from a bottle like I never held your mornings.
 
-The joke is the mug's wounded pride: everything else on the desk got
-looked after today — the plant watered, the phone charged — while the
-mug sat empty since lunch. If this neglect keeps up, it will have to
-find a new career, and the only opening on a desk is pen holder.
+The mug does not beg. It presents evidence: it is cold, the spoon from
+the morning coffee is still sitting in it, and the ring stain underneath
+dried hours ago. Then the betrayal — the owner is sipping from a bottle
+right in front of it. The last line carries the history: this mug held
+every morning, and it is being treated like a stranger.
 
-The message is 130 characters, inside the 160-character limit. The
+The message is 125 characters, inside the 160-character limit. The
 program validates it before writing (non-empty, no leading or trailing
 whitespace, no newline, tab, or double space, at most 160 characters,
 UTF-8) and reads the file back to verify the round-trip.
