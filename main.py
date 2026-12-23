@@ -56,6 +56,7 @@ def write_entry():
     path = output_path()
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(TEXT, encoding="utf-8")
+    os.chmod(path, 0o644)
     written = path.read_text(encoding="utf-8")
     if written != TEXT:
         raise RuntimeError(
